@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studio-uml"
+dynamic = ["version"]
+description = "StarUML-style UML diagram editor for the HELHa \"Formalisation et modélisation\" course (class, object, use case, activity, state, sequence) with PNG/SVG/PDF export."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Studio UML contributors" }]
+requires-python = ">=3.8"
+dependencies = ["PyQt5>=5.15"]
+keywords = ["uml", "diagram", "staruml", "helha", "class-diagram", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications :: Qt",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: French",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Software Development :: Documentation",
+]
+
+[project.urls]
+Homepage = "https://github.com/Dexsirko/studio-uml"
+Releases = "https://github.com/Dexsirko/studio-uml/releases"
+
+[project.gui-scripts]
+studio-uml = "studio_uml.main:main"
+
+[tool.setuptools]
+packages = ["studio_uml"]
+
+[tool.setuptools.dynamic]
+version = { attr = "studio_uml.__version__" }
+
+[tool.setuptools.package-data]
+studio_uml = ["fonts/*"]

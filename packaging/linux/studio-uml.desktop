@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Studio UML
+GenericName=UML diagram editor
+GenericName[fr]=Éditeur de diagrammes UML
+Comment=Classes, objets, cas d'utilisation, activité, états, séquence — export PNG
+Exec=studio-uml %f
+Icon=studio-uml
+Terminal=false
+Categories=Development;Education;Graphics;
+Keywords=UML;diagram;diagramme;StarUML;HELHa;
+MimeType=application/x-studio-uml;
+StartupWMClass=studio-uml

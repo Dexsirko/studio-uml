@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-studio-uml">
+    <comment>Studio UML project</comment>
+    <comment xml:lang="fr">Projet Studio UML</comment>
+    <glob pattern="*.huml"/>
+    <icon name="studio-uml"/>
+  </mime-type>
+</mime-info>
